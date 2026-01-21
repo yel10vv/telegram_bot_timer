@@ -1,0 +1,6 @@
+.env
+instruction.txt
+Dockerfile
+.dockerignore
+.git
+.gitignore
